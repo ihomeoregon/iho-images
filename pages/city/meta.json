@@ -104,6 +104,20 @@
   "city": "Vancouver",
   "state": "WA"
  },
+ "Living-in-Hazel-Dell": {
+  "name": "Living in Hazel Dell",
+  "title": "Living in Hazel Dell, Washington: A Local Guide",
+  "listings": "/Hazel-Dell",
+  "city": "Hazel Dell",
+  "state": "WA"
+ },
+ "Living-in-Brush-Prairie": {
+  "name": "Living in Brush Prairie",
+  "title": "Living in Brush Prairie, Washington: A Local Guide",
+  "listings": "/Brush-Prairie",
+  "city": "Brush Prairie",
+  "state": "WA"
+ },
  "Living-in-Camas": {
   "name": "Living in Camas",
   "title": "Living in Camas, Washington: A Local Guide",
