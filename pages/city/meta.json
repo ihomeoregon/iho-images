@@ -1,0 +1,142 @@
+{
+ "Living-in-Portland": {
+  "name": "Living in Portland",
+  "title": "Living in Portland, Oregon: A Local Guide",
+  "listings": "/Portland",
+  "city": "Portland",
+  "state": "OR"
+ },
+ "Living-in-Beaverton": {
+  "name": "Living in Beaverton",
+  "title": "Living in Beaverton, Oregon: A Local Guide",
+  "listings": "/Beaverton",
+  "city": "Beaverton",
+  "state": "OR"
+ },
+ "Living-in-Hillsboro": {
+  "name": "Living in Hillsboro",
+  "title": "Living in Hillsboro, Oregon: A Local Guide",
+  "listings": "/Hillsboro",
+  "city": "Hillsboro",
+  "state": "OR"
+ },
+ "Living-in-Tigard": {
+  "name": "Living in Tigard",
+  "title": "Living in Tigard, Oregon: A Local Guide",
+  "listings": "/Tigard",
+  "city": "Tigard",
+  "state": "OR"
+ },
+ "Living-in-Lake-Oswego": {
+  "name": "Living in Lake Oswego",
+  "title": "Living in Lake Oswego, Oregon: A Local Guide",
+  "listings": "/Lake-Oswego",
+  "city": "Lake Oswego",
+  "state": "OR"
+ },
+ "Living-in-West-Linn": {
+  "name": "Living in West Linn",
+  "title": "Living in West Linn, Oregon: A Local Guide",
+  "listings": "/WEST-LINN",
+  "city": "West Linn",
+  "state": "OR"
+ },
+ "Living-in-Oregon-City": {
+  "name": "Living in Oregon City",
+  "title": "Living in Oregon City, Oregon: A Local Guide",
+  "listings": "/Oregon-City",
+  "city": "Oregon City",
+  "state": "OR"
+ },
+ "Living-in-Milwaukie": {
+  "name": "Living in Milwaukie",
+  "title": "Living in Milwaukie, Oregon: A Local Guide",
+  "listings": "/Milwaukie",
+  "city": "Milwaukie",
+  "state": "OR"
+ },
+ "Living-in-Happy-Valley": {
+  "name": "Living in Happy Valley",
+  "title": "Living in Happy Valley, Oregon: A Local Guide",
+  "listings": "/Happy-Valley",
+  "city": "Happy Valley",
+  "state": "OR"
+ },
+ "Living-in-Clackamas": {
+  "name": "Living in Clackamas",
+  "title": "Living in Clackamas, Oregon: A Local Guide",
+  "listings": "/Clackamas",
+  "city": "Clackamas",
+  "state": "OR"
+ },
+ "Living-in-Gresham": {
+  "name": "Living in Gresham",
+  "title": "Living in Gresham, Oregon: A Local Guide",
+  "listings": "/Gresham",
+  "city": "Gresham",
+  "state": "OR"
+ },
+ "Living-in-Troutdale-and-Corbett": {
+  "name": "Living in Troutdale and Corbett",
+  "title": "Living in Troutdale & Corbett, Oregon: A Local Guide",
+  "listings": "/Troutdale-&-Corbett",
+  "city": "Troutdale & Corbett",
+  "state": "OR"
+ },
+ "Living-in-Scappoose": {
+  "name": "Living in Scappoose",
+  "title": "Living in Scappoose, Oregon: A Local Guide",
+  "listings": "/Scappoose",
+  "city": "Scappoose",
+  "state": "OR"
+ },
+ "Living-in-St-Helens": {
+  "name": "Living in St. Helens",
+  "title": "Living in St. Helens, Oregon: A Local Guide",
+  "listings": "/St-Helens",
+  "city": "St. Helens",
+  "state": "OR"
+ },
+ "Living-in-Vancouver": {
+  "name": "Living in Vancouver",
+  "title": "Living in Vancouver, Washington: A Local Guide",
+  "listings": "/Vancouver",
+  "city": "Vancouver",
+  "state": "WA"
+ },
+ "Living-in-Camas": {
+  "name": "Living in Camas",
+  "title": "Living in Camas, Washington: A Local Guide",
+  "listings": "/CAMAS",
+  "city": "Camas",
+  "state": "WA"
+ },
+ "Living-in-Washougal": {
+  "name": "Living in Washougal",
+  "title": "Living in Washougal, Washington: A Local Guide",
+  "listings": "/Washougal",
+  "city": "Washougal",
+  "state": "WA"
+ },
+ "Living-in-Ridgefield": {
+  "name": "Living in Ridgefield",
+  "title": "Living in Ridgefield, Washington: A Local Guide",
+  "listings": "/Ridgefield",
+  "city": "Ridgefield",
+  "state": "WA"
+ },
+ "Living-in-Battle-Ground": {
+  "name": "Living in Battle Ground",
+  "title": "Living in Battle Ground, Washington: A Local Guide",
+  "listings": "/Battle-Ground",
+  "city": "Battle Ground",
+  "state": "WA"
+ },
+ "Living-in-Woodland": {
+  "name": "Living in Woodland",
+  "title": "Living in Woodland, Washington: A Local Guide",
+  "listings": "/Woodland",
+  "city": "Woodland",
+  "state": "WA"
+ }
+}
