@@ -146,11 +146,18 @@
   "city": "Battle Ground",
   "state": "WA"
  },
- "Living-in-Woodland": {
-  "name": "Living in Woodland",
-  "title": "Living in Woodland, Washington: A Local Guide",
-  "listings": "/Woodland",
-  "city": "Woodland",
+ "Living-in-La-Center": {
+  "name": "Living in La Center",
+  "title": "Living in La Center, Washington: A Local Guide",
+  "listings": "/La-Center",
+  "city": "La Center",
+  "state": "WA"
+ },
+ "Living-in-Longview": {
+  "name": "Living in Longview",
+  "title": "Living in Longview, Washington: A Local Guide",
+  "listings": "/Longview",
+  "city": "Longview",
   "state": "WA"
  }
 }

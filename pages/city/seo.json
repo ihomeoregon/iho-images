@@ -170,20 +170,11 @@
   "ogtitle": "Living in Battle Ground, Washington: A Local Guide",
   "ogdescription": "What it's like to live in Battle Ground, plus favorite annual events and seasonal happenings, from Realtor Matthew McCarthy."
  },
- "Living in Woodland": {
-  "label": "Living in Woodland",
-  "url": "/Living-in-Woodland",
-  "metatitle": "Living in Woodland, Washington | City Guide & Annual Events",
-  "metadescription": "Living in Woodland, Washington: neighborhoods, schools, parks and favorite annual events all year, from local Realtor Matthew McCarthy.",
-  "metakeywords": "living in Woodland, moving to Woodland WA, Woodland homes for sale, Woodland schools, things to do in Woodland, Woodland events, Cowlitz and Clark counties",
-  "ogtitle": "Living in Woodland, Washington: A Local Guide",
-  "ogdescription": "What it's like to live in Woodland, plus favorite annual events and seasonal happenings, from Realtor Matthew McCarthy."
- },
  "City Guides": {
   "label": "City Guides",
   "url": "/City-Guides",
   "metatitle": "City Guides: Portland Metro & SW Washington | I Home Oregon",
-  "metadescription": "Local guides to 20 Portland Metro & SW Washington communities: neighborhoods, schools, parks and favorite annual events, from Realtor Matthew McCarthy.",
+  "metadescription": "Local guides to 23 Portland Metro & SW Washington communities: neighborhoods, schools, parks and favorite annual events, from Realtor Matthew McCarthy.",
   "metakeywords": "Portland Metro city guides, SW Washington city guides, moving to Portland Metro, best places to live near Portland, Vancouver WA guide",
   "ogtitle": "City Guides: Portland Metro & SW Washington",
   "ogdescription": "Get to know each community, from neighborhoods and schools to favorite events all year long."
@@ -205,5 +196,23 @@
   "metakeywords": "living in Brush Prairie, moving to Brush Prairie WA, Brush Prairie homes for sale, Brush Prairie schools, things to do in Brush Prairie, Brush Prairie events, Clark County, acreage homes, Hockinson",
   "ogtitle": "Living in Brush Prairie, Washington: A Local Guide",
   "ogdescription": "What it's like to live in Brush Prairie, plus favorite annual events and seasonal happenings, from Realtor Matthew McCarthy."
+ },
+ "Living in La Center": {
+  "label": "Living in La Center",
+  "url": "/Living-in-La-Center",
+  "metatitle": "Living in La Center, Washington | City Guide & Annual Events",
+  "metadescription": "Living in La Center, Washington: neighborhoods, schools, parks and favorite annual events all year, from local Realtor Matthew McCarthy.",
+  "metakeywords": "living in La Center, moving to La Center WA, La Center homes for sale, La Center schools, things to do in La Center, La Center events, Clark County",
+  "ogtitle": "Living in La Center, Washington: A Local Guide",
+  "ogdescription": "What it's like to live in La Center, plus favorite annual events and seasonal happenings, from Realtor Matthew McCarthy."
+ },
+ "Living in Longview": {
+  "label": "Living in Longview",
+  "url": "/Living-in-Longview",
+  "metatitle": "Living in Longview, Washington | City Guide & Annual Events",
+  "metadescription": "Living in Longview, Washington: neighborhoods, schools, parks, Squirrel Fest and favorite events all year, from local Realtor Matthew McCarthy.",
+  "metakeywords": "living in Longview, moving to Longview WA, Longview homes for sale, Longview schools, things to do in Longview, Longview events, Cowlitz County, Squirrel Fest, Lake Sacajawea",
+  "ogtitle": "Living in Longview, Washington: A Local Guide",
+  "ogdescription": "What it's like to live in Longview, plus favorite annual events and seasonal happenings, from Realtor Matthew McCarthy."
  }
 }
