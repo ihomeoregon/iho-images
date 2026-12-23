@@ -192,7 +192,7 @@ dict(key='Corbett', stay=STAY, name='Corbett', state='OR', county='Multnomah Cou
  },
  outdoors=['Vista House at Crown Point, Rooster Rock, Guy W. Talbot (Latourell Falls) and Lewis and Clark state parks', 'Hikes to Angel\'s Rest and Larch Mountain, with Multnomah Falls just up the highway', 'The Sandy and Columbia rivers for fishing, paddling and beach days'],
  gather='The heart of town is the century-old Corbett Country Market on the Historic Columbia River Highway, a local favorite for house-smoked BBQ to go, homemade pies and everyday groceries. For more dining and shopping, Troutdale is about 15 minutes away.',
- links=[('Corbett School District', 'https://www.corbett.k12.or.us/'), ('Oregon State Parks', 'https://stateparks.oregon.gov/'), ('West Columbia Gorge Chamber', 'https://westcolumbiagorgechamber.com/')],
+ links=[('Oregon State Parks', 'https://stateparks.oregon.gov/'), ('West Columbia Gorge Chamber', 'https://westcolumbiagorgechamber.com/')],
  extra='Prefer a walkable downtown nearby? See my ' + O('/Living-in-Troutdale', 'Living in Troutdale guide') + '.'),
 
 dict(key='Scappoose', name='Scappoose', state='OR', county='Columbia County', listings='/Scappoose', drive='About 30 minutes from downtown Portland without traffic',
