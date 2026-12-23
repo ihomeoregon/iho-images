@@ -98,15 +98,6 @@
   "ogtitle": "Living in Gresham, Oregon: A Local Guide",
   "ogdescription": "What it's like to live in Gresham, plus favorite annual events and seasonal happenings, from Realtor Matthew McCarthy."
  },
- "Living in Troutdale and Corbett": {
-  "label": "Living in Troutdale and Corbett",
-  "url": "/Living-in-Troutdale-and-Corbett",
-  "metatitle": "Living in Troutdale & Corbett, Oregon | City Guide & Annual Events",
-  "metadescription": "Living in Troutdale & Corbett, Oregon: neighborhoods, schools, parks and favorite annual events all year, from local Realtor Matthew McCarthy.",
-  "metakeywords": "living in Troutdale & Corbett, moving to Troutdale & Corbett OR, Troutdale & Corbett homes for sale, Troutdale & Corbett schools, things to do in Troutdale & Corbett, Troutdale & Corbett events, Multnomah County",
-  "ogtitle": "Living in Troutdale & Corbett, Oregon: A Local Guide",
-  "ogdescription": "What it's like to live in Troutdale & Corbett, plus favorite annual events and seasonal happenings, from Realtor Matthew McCarthy."
- },
  "Living in Scappoose": {
   "label": "Living in Scappoose",
   "url": "/Living-in-Scappoose",
@@ -174,7 +165,7 @@
   "label": "City Guides",
   "url": "/City-Guides",
   "metatitle": "City Guides: Portland Metro & SW Washington | I Home Oregon",
-  "metadescription": "Local guides to 23 Portland Metro & SW Washington communities: neighborhoods, schools, parks and favorite annual events, from Realtor Matthew McCarthy.",
+  "metadescription": "Local guides to 24 Portland Metro & SW Washington communities: neighborhoods, schools, parks and favorite annual events, from Realtor Matthew McCarthy.",
   "metakeywords": "Portland Metro city guides, SW Washington city guides, moving to Portland Metro, best places to live near Portland, Vancouver WA guide",
   "ogtitle": "City Guides: Portland Metro & SW Washington",
   "ogdescription": "Get to know each community, from neighborhoods and schools to favorite events all year long."
@@ -214,5 +205,23 @@
   "metakeywords": "living in Longview, moving to Longview WA, Longview homes for sale, Longview schools, things to do in Longview, Longview events, Cowlitz County, Squirrel Fest, Lake Sacajawea",
   "ogtitle": "Living in Longview, Washington: A Local Guide",
   "ogdescription": "What it's like to live in Longview, plus favorite annual events and seasonal happenings, from Realtor Matthew McCarthy."
+ },
+ "Living in Troutdale": {
+  "label": "Living in Troutdale",
+  "url": "/Living-in-Troutdale",
+  "metatitle": "Living in Troutdale, Oregon | City Guide & Annual Events",
+  "metadescription": "Living in Troutdale, Oregon: neighborhoods, schools, the Sandy River, First Friday and favorite events all year, from local Realtor Matthew McCarthy.",
+  "metakeywords": "living in Troutdale, moving to Troutdale OR, Troutdale homes for sale, Troutdale schools, things to do in Troutdale, Troutdale events, Multnomah County, Gateway to the Gorge, First Friday",
+  "ogtitle": "Living in Troutdale, Oregon: A Local Guide",
+  "ogdescription": "What it's like to live in Troutdale, plus favorite annual events and seasonal happenings, from Realtor Matthew McCarthy."
+ },
+ "Living in Corbett": {
+  "label": "Living in Corbett",
+  "url": "/Living-in-Corbett",
+  "metatitle": "Living in Corbett, Oregon | City Guide & Annual Events",
+  "metadescription": "Living in Corbett, Oregon: acreage, top-rated schools, Gorge hikes, farms and favorite events all year, from local Realtor Matthew McCarthy.",
+  "metakeywords": "living in Corbett, moving to Corbett OR, Corbett homes for sale, Corbett schools, things to do in Corbett, Corbett events, Multnomah County, Columbia River Gorge, acreage",
+  "ogtitle": "Living in Corbett, Oregon: A Local Guide",
+  "ogdescription": "What it's like to live in Corbett, plus favorite annual events and seasonal happenings, from Realtor Matthew McCarthy."
  }
 }

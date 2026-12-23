@@ -76,11 +76,18 @@
   "city": "Gresham",
   "state": "OR"
  },
- "Living-in-Troutdale-and-Corbett": {
-  "name": "Living in Troutdale and Corbett",
-  "title": "Living in Troutdale & Corbett, Oregon: A Local Guide",
-  "listings": "/Troutdale-&-Corbett",
-  "city": "Troutdale & Corbett",
+ "Living-in-Troutdale": {
+  "name": "Living in Troutdale",
+  "title": "Living in Troutdale, Oregon: A Local Guide",
+  "listings": "/Troutdale",
+  "city": "Troutdale",
+  "state": "OR"
+ },
+ "Living-in-Corbett": {
+  "name": "Living in Corbett",
+  "title": "Living in Corbett, Oregon: A Local Guide",
+  "listings": "/Corbett",
+  "city": "Corbett",
   "state": "OR"
  },
  "Living-in-Scappoose": {
