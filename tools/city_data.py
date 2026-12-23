@@ -3,6 +3,13 @@ LS = 'style="color: #1b2a44; font-weight: bold;"'
 def E(u, t): return f'<a href="{u}" target="_blank" rel="noopener" {LS}>{t}</a>'
 def O(p, t): return f'<a href="https://www.ihomeoregon.com{p}" {LS}>{t}</a>'
 
+STAY = ('<div style="background: #1b2a44; border-radius: 12px; padding: 26px 22px; margin: 30px 0 10px; text-align: center;">'
+ '<p style="color: #FCB408; font-weight: bold; letter-spacing: 1.5px; font-size: 13px; margin: 0 0 8px;">TRY THE AREA BEFORE YOU MOVE</p>'
+ '<p style="color: #ffffff; font-size: 22px; font-weight: bold; margin: 0 0 10px;">Stay at My Springdale Farm Stay</p>'
+ '<p style="color: #ffffff; margin: 0 0 16px;">Between Troutdale and Corbett, my guest room has its own private bath, a wet bar with coffee, a private patio, and views of Mt. Hood, Mt. Jefferson and the farmland, plus alpacas and goats to say hello to. The Sandy River, historic downtown Troutdale and Multnomah Falls are all a short drive away. It\'s a relaxing way to get a feel for the area while you look at homes.</p>'
+ '<p style="margin: 0;"><a href="https://www.airbnb.com/rooms/596314927478890643" target="_blank" rel="noopener" style="display: inline-block; background: #FCB408; color: #1b2a44; font-weight: bold; font-size: 17px; padding: 12px 28px; border-radius: 6px; text-decoration: none; margin: 5px;">Book on Airbnb</a> '
+ '<a href="https://www.vrbo.com/3452918" target="_blank" rel="noopener" style="display: inline-block; background: #1b2a44; color: #ffffff; font-weight: bold; font-size: 17px; padding: 10px 26px; border-radius: 6px; border: 2px solid #FCB408; text-decoration: none; margin: 5px;">Book on Vrbo</a></p></div>')
+
 CITIES = [
 dict(key='Portland', name='Portland', state='OR', county='Multnomah County', listings='/Portland', drive='You are in it: most neighborhoods are 10 to 20 minutes from downtown without traffic',
  schools=[('Portland Public Schools', 'https://www.pps.net/'), ('David Douglas', 'https://www.ddouglas.k12.or.us/'), ('Parkrose', 'https://www.parkrose.k12.or.us/')],
@@ -158,7 +165,7 @@ dict(key='Gresham', name='Gresham', state='OR', county='Multnomah County', listi
  gather='Historic downtown Gresham has local restaurants and shops around the Arts Plaza.',
  links=[('City of Gresham', 'https://www.greshamoregon.gov/'), ('Multnomah County Library', 'https://multcolib.org/')]),
 
-dict(key='Troutdale', name='Troutdale', state='OR', county='Multnomah County', listings='/Troutdale', drive='About 20 to 25 minutes from downtown Portland via I-84 without traffic',
+dict(key='Troutdale', stay=STAY, name='Troutdale', state='OR', county='Multnomah County', listings='/Troutdale', drive='About 20 to 25 minutes from downtown Portland via I-84 without traffic',
  schools=[('Reynolds School District', 'https://www.reynolds.k12.or.us/'), ('Corbett School District (east edge)', 'https://www.corbett.k12.or.us/')],
  intro="Troutdale is the Gateway to the Gorge, where the Sandy River meets the Historic Columbia River Highway. Its walkable historic downtown, lively art scene and riverside parks give it a small-town feel, with Portland about 20 minutes away and some of Oregon's best waterfalls and hikes just up the road.",
  feel="You will find established neighborhoods and newer homes close to I-84, view homes on the hills above the Sandy River, and condos and townhomes near downtown. Commuting is easy, and weekends start right at the edge of town.",
@@ -173,7 +180,7 @@ dict(key='Troutdale', name='Troutdale', state='OR', county='Multnomah County', l
  links=[('City of Troutdale', 'https://www.troutdaleoregon.gov/'), ('Explore Troutdale', 'https://www.exploretroutdale.com/'), ('Troutdale community events', 'https://www.troutdaleoregon.gov/node/2001')],
  extra='Want more space and a rural setting? See my ' + O('/Living-in-Corbett', 'Living in Corbett guide') + ', just up the road.'),
 
-dict(key='Corbett', name='Corbett', state='OR', county='Multnomah County', listings='/Corbett', drive='About 30 to 35 minutes from downtown Portland via I-84 without traffic',
+dict(key='Corbett', stay=STAY, name='Corbett', state='OR', county='Multnomah County', listings='/Corbett', drive='About 30 to 35 minutes from downtown Portland via I-84 without traffic',
  schools=[('Corbett School District', 'https://www.corbett.k12.or.us/')],
  intro="Corbett is a tight-knit rural community perched above the Columbia River at the start of the Gorge, with active family farms, sweeping river views and world-class hiking out the back door. Families seek it out for its highly regarded K-12 school and a hometown spirit you can feel at every Grange event and Fourth of July parade.",
  feel="Homes here are mostly acreage, small farms, horse properties and view homes, many with river or mountain views, along with some homes closer to the Historic Columbia River Highway. Many rural properties have wells and septic systems, so thorough inspections are part of buying well here.",

@@ -45,6 +45,7 @@ def build(c):
         seasons,
         h2('Parks &amp; the Outdoors'), ul(c['outdoors']),
         h2('Eat, Shop &amp; Gather'), f'<p>{c["gather"]}</p>',
+        (c.get('stay') or ''),
         h2('Helpful Local Links'), links,
         h2(f'Thinking About a Move to {nm}?'),
         f'<p>Whether you\'re buying your first home, moving up or selling, I can help you understand the {nm} market street by street. '
