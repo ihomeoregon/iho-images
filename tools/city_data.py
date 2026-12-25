@@ -4,11 +4,11 @@ def E(u, t): return f'<a href="{u}" target="_blank" rel="noopener" {LS}>{t}</a>'
 def O(p, t): return f'<a href="https://www.ihomeoregon.com{p}" {LS}>{t}</a>'
 
 STAY = ('<div style="background: #1b2a44; border-radius: 12px; padding: 26px 22px; margin: 30px 0 10px; text-align: center;">'
- '<p style="color: #FCB408; font-weight: bold; letter-spacing: 1.5px; font-size: 13px; margin: 0 0 8px;">TRY THE AREA BEFORE YOU MOVE</p>'
- '<p style="color: #ffffff; font-size: 22px; font-weight: bold; margin: 0 0 10px;">Stay at My Springdale Farm Stay</p>'
- '<p style="color: #ffffff; margin: 0 0 16px;">Between Troutdale and Corbett, my guest room has its own private bath, a wet bar with coffee, a private patio, and views of Mt. Hood, Mt. Jefferson and the farmland, plus alpacas and goats to say hello to. The Sandy River, historic downtown Troutdale and Multnomah Falls are all a short drive away. It\'s a relaxing way to get a feel for the area while you look at homes.</p>'
- '<p style="margin: 0;"><a href="https://www.airbnb.com/rooms/596314927478890643" target="_blank" rel="noopener" style="display: inline-block; background: #FCB408; color: #1b2a44; font-weight: bold; font-size: 17px; padding: 12px 28px; border-radius: 6px; text-decoration: none; margin: 5px;">Book on Airbnb</a> '
- '<a href="https://www.vrbo.com/3452918" target="_blank" rel="noopener" style="display: inline-block; background: #1b2a44; color: #ffffff; font-weight: bold; font-size: 17px; padding: 10px 26px; border-radius: 6px; border: 2px solid #FCB408; text-decoration: none; margin: 5px;">Book on Vrbo</a></p></div>')
+ '<p style="color: #FCB408; font-weight: bold; letter-spacing: 1.5px; font-size: 13px; margin: 0 0 8px;">A QUIET GETAWAY NEAR THE GORGE</p>'
+ '<p style="color: #ffffff; font-size: 22px; font-weight: bold; margin: 0 0 10px;">Alpaca Farm Stay in Springdale</p>'
+ '<p style="color: #ffffff; margin: 0 0 16px;">Tucked between Troutdale and Corbett, this peaceful little farm stay is made for slowing down. Wake up to Mt. Hood and Mt. Jefferson, then relax on a mountain-facing patio or the porch swing as the alpacas graze at sunset. The modern private suite has its own entrance, a kitchenette and a luxurious walk-in shower. Historic downtown Troutdale is minutes away, and Multnomah Falls is about 18 minutes up the Gorge.</p>'
+ '<p style="margin: 0;"><a href="https://www.vrbo.com/3452918" target="_blank" rel="noopener" style="display: inline-block; background: #FCB408; color: #1b2a44; font-weight: bold; font-size: 17px; padding: 12px 28px; border-radius: 6px; text-decoration: none; margin: 5px;">View on Vrbo</a> '
+ '<a href="https://www.airbnb.com/rooms/596314927478890643" target="_blank" rel="noopener" style="display: inline-block; background: #1b2a44; color: #ffffff; font-weight: bold; font-size: 17px; padding: 10px 26px; border-radius: 6px; border: 2px solid #FCB408; text-decoration: none; margin: 5px;">View on Airbnb</a></p></div>')
 
 CITIES = [
 dict(key='Portland', name='Portland', state='OR', county='Multnomah County', listings='/Portland', drive='You are in it: most neighborhoods are 10 to 20 minutes from downtown without traffic',
