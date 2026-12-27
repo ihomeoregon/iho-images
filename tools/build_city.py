@@ -82,6 +82,17 @@ def hub():
         '<div style="max-width: 1000px; margin: 0 auto; padding: 0 16px 30px; line-height: 1.7; font-size: 17px; color: #333;">',
         '<p style="font-size: 19px; text-align: center; margin: 0 0 30px;">Choosing where to live is as important as choosing the home. These guides share what each city is like, how to enjoy it through every season, and helpful local links.</p>',
         h2('Oregon'), grid(orc), h2('Southwest Washington'), grid(wa),
+        h2('More Guides for Your Move'),
+        '<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; margin: 0 0 40px;">' + ''.join(
+            f'<a href="https://www.ihomeoregon.com/{u}" style="display: block; text-decoration: none; color: inherit; background: #f7f4ec; border-radius: 12px; padding: 20px 22px; border-top: 4px solid #FCB408;">'
+            f'<span style="display: block; color: #b98500; font-weight: bold; letter-spacing: 1.5px; font-size: 12px;">{e}</span>'
+            f'<span style="display: block; color: #1b2a44; font-size: 21px; font-weight: bold; margin: 4px 0 6px;">{t}</span>'
+            f'<span style="display: block; font-size: 15px;">{d}</span></a>'
+            for u, e, t, d in [
+                ('Portland-Neighborhoods', 'PORTLAND', 'Portland Neighborhoods', 'Main streets, food, music, art and annual events in 23 neighborhoods.'),
+                ('Portland-Metro-vs-SW-Washington', 'OREGON VS WASHINGTON', 'Where Should You Buy?', 'Taxes, buying costs, commutes and lifestyle, side by side.'),
+                ('LGBTQ-Homebuyer-Guide', 'BUYER GUIDE', 'LGBTQ+ Homebuyer Guide', 'Your rights, buying with a partner and local community resources.'),
+            ]) + '</div>',
         '<div style="background: #1b2a44; border-radius: 12px; padding: 26px 20px; text-align: center;"><p style="color: #ffffff; font-size: 21px; font-weight: bold; margin: 0 0 6px;">Not sure which community fits you best?</p><p style="color: #FCB408; font-weight: bold; letter-spacing: 1.5px; font-size: 13px; margin: 0 0 14px;">TEXTING IS THE FASTEST WAY TO REACH ME</p><p style="margin: 0;"><a href="sms:+19712852718" style="display: inline-block; background: #FCB408; color: #1b2a44; font-weight: bold; font-size: 17px; padding: 12px 28px; border-radius: 6px; text-decoration: none; margin: 5px;">Text Matthew</a> <a href="tel:+19712852718" style="display: inline-block; background: #1b2a44; color: #ffffff; font-weight: bold; font-size: 17px; padding: 10px 26px; border-radius: 6px; border: 2px solid #FCB408; text-decoration: none; margin: 5px;">Call 971-285-2718</a></p></div>',
         '</div>'
     ]) + '\n'

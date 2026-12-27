@@ -23,6 +23,7 @@ dict(key='Portland', name='Portland', state='OR', county='Multnomah County', lis
  },
  outdoors=[E('https://forestparkconservancy.org/', 'Forest Park') + ', one of the largest urban forests in the country', 'Washington Park, Laurelhurst Park and Mt. Tabor', E('https://www.portland.gov/parks', 'Portland Parks & Recreation') + ' for pools, community centers and classes'],
  gather='Each neighborhood has its own main street. Spend a Saturday on Mississippi, Alberta, Hawthorne, Division or NW 23rd, and save room for the food carts.',
+ extra='Want a closer look? My <a href="https://www.ihomeoregon.com/Portland-Neighborhoods" style="color: #1b2a44; font-weight: bold;">Portland neighborhood guide</a> covers 23 neighborhoods, from St. Johns and N Williams to Sellwood and the Pearl, with their main streets, food, music and favorite annual events.',
  links=[('City of Portland', 'https://www.portland.gov/'), ('Travel Portland events', 'https://www.travelportland.com/events/'), ('Multnomah County Library', 'https://multcolib.org/')]),
 
 dict(key='Beaverton', name='Beaverton', state='OR', county='Washington County', listings='/Beaverton', drive='About 15 to 20 minutes from downtown Portland without traffic',
