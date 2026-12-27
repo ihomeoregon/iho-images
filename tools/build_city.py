@@ -39,7 +39,7 @@ def build(c):
         '<p style="color: #b98500; font-weight: bold; letter-spacing: 1.5px; font-size: 13px; margin: 0 0 8px;">AT A GLANCE</p>'
         + ul([f'<strong>County:</strong> {c["county"]}', f'<strong>Schools:</strong> {schools}', f'<strong>Getting to Portland:</strong> {c["drive"]}',
               f'<strong>Homes for sale:</strong> {O(c["listings"], "See current " + nm + " listings")}']) + '</div>',
-        h2(f'Neighborhoods &amp; Feel'), f'<p>{c["feel"]}</p>' + (f'<p>{c["extra"]}</p>' if c.get('extra') else ''),
+        h2(f'Neighborhoods &amp; Feel'), f'<p>{c["feel"]}</p>' + (f'<p>{c["extra"]}</p>' if c.get('extra') else '') + (f'<p>{NB_LINK[c["name"]]}</p>' if c['name'] in NB_LINK else ''),
         h2(f'Enjoy {nm} All Year'),
         '<p>Favorite annual events and seasonal happenings. Dates change each year, so check the organizer\'s site before you go.</p>',
         seasons,
@@ -90,6 +90,11 @@ def hub():
             f'<span style="display: block; font-size: 15px;">{d}</span></a>'
             for u, e, t, d in [
                 ('Portland-Neighborhoods', 'PORTLAND', 'Portland Neighborhoods', 'Main streets, food, music, art and annual events in 23 neighborhoods.'),
+                ('Vancouver-Neighborhoods', 'VANCOUVER, WA', 'Vancouver Neighborhoods', 'Downtown, the waterfront, Felida, Salmon Creek and East Vancouver.'),
+                ('Camas-Neighborhoods', 'CAMAS, WA', 'Camas Neighborhoods', 'Downtown, Prune Hill, Lacamas Lake and the North Shore.'),
+                ('Beaverton-Hillsboro-Neighborhoods', 'WEST SIDE', 'Beaverton &amp; Hillsboro', 'Old Town, Bethany, Orenco Station and Main Street Hillsboro.'),
+                ('Lake-Oswego-Neighborhoods', 'LAKE OSWEGO', 'Lake Oswego Neighborhoods', 'Downtown, Lake Grove, Palisades and how lake access works.'),
+                ('Gresham-Neighborhoods', 'GRESHAM', 'Gresham Neighborhoods', 'Historic Downtown, the buttes, Pleasant Valley and more.'),
                 ('Portland-Metro-vs-SW-Washington', 'OREGON VS WASHINGTON', 'Where Should You Buy?', 'Taxes, buying costs, commutes and lifestyle, side by side.'),
                 ('Moving-to-Portland-Metro', 'RELOCATION', 'Moving to Portland Metro', 'Where to live, weather, getting around and your first-30-days checklist.'),
                 ('LGBTQ-Homebuyer-Guide', 'BUYER GUIDE', 'LGBTQ+ Homebuyer Guide', 'Your rights, buying with a partner and local community resources.'),
@@ -97,6 +102,16 @@ def hub():
         '<div style="background: #1b2a44; border-radius: 12px; padding: 26px 20px; text-align: center;"><p style="color: #ffffff; font-size: 21px; font-weight: bold; margin: 0 0 6px;">Not sure which community fits you best?</p><p style="color: #FCB408; font-weight: bold; letter-spacing: 1.5px; font-size: 13px; margin: 0 0 14px;">TEXTING IS THE FASTEST WAY TO REACH ME</p><p style="margin: 0;"><a href="sms:+19712852718" style="display: inline-block; background: #FCB408; color: #1b2a44; font-weight: bold; font-size: 17px; padding: 12px 28px; border-radius: 6px; text-decoration: none; margin: 5px;">Text Matthew</a> <a href="tel:+19712852718" style="display: inline-block; background: #1b2a44; color: #ffffff; font-weight: bold; font-size: 17px; padding: 10px 26px; border-radius: 6px; border: 2px solid #FCB408; text-decoration: none; margin: 5px;">Call 971-285-2718</a></p></div>',
         '</div>'
     ]) + '\n'
+
+_nl = lambda u, t: f'<a href="https://www.ihomeoregon.com/{u}" style="color: #1b2a44; font-weight: bold;">{t}</a>'
+NB_LINK = {
+    'Vancouver': 'Want a closer look? My ' + _nl('Vancouver-Neighborhoods', 'Vancouver neighborhood guide') + ' covers downtown, the waterfront, Uptown Village, Felida, Salmon Creek and East Vancouver, with their food, events and home styles.',
+    'Camas': 'Want a closer look? My ' + _nl('Camas-Neighborhoods', 'Camas neighborhood guide') + ' covers Downtown Camas, Prune Hill, Lacamas Lake, Grass Valley and the North Shore.',
+    'Beaverton': 'Want a closer look? My ' + _nl('Beaverton-Hillsboro-Neighborhoods', 'Beaverton &amp; Hillsboro neighborhood guide') + ' covers Old Town Beaverton, Murrayhill, Bethany, Orenco Station and more.',
+    'Hillsboro': 'Want a closer look? My ' + _nl('Beaverton-Hillsboro-Neighborhoods', 'Beaverton &amp; Hillsboro neighborhood guide') + ' covers Orenco Station, AmberGlen &amp; Tanasbourne, Downtown Hillsboro and more.',
+    'Lake Oswego': 'Want a closer look? My ' + _nl('Lake-Oswego-Neighborhoods', 'Lake Oswego neighborhood guide') + ' covers downtown and First Addition, Old Town, Lake Grove, Palisades and Westlake, plus how lake access works.',
+    'Gresham': 'Want a closer look? My ' + _nl('Gresham-Neighborhoods', 'Gresham neighborhood guide') + ' covers Historic Downtown, the Civic Neighborhood, Gresham Butte, Pleasant Valley and Northeast Gresham.',
+}
 
 if __name__ == '__main__':
     os.makedirs('pages/city', exist_ok=True)
