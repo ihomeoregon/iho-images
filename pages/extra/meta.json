@@ -79,5 +79,50 @@
   "kw": "Gresham neighborhoods, living in Gresham Oregon, Gresham homes for sale, Historic Downtown Gresham, Persimmon, Pleasant Valley Gresham",
   "og": "Gresham Neighborhoods: A Local's Guide",
   "ogd": "A historic Main Avenue, forested buttes, trails and the gateway to Mount Hood."
+ },
+ "Tigard-Neighborhoods": {
+  "name": "Tigard Neighborhoods",
+  "header": "Tigard Neighborhoods: A Local's Guide",
+  "title": "Tigard Neighborhoods Guide | Homes, Parks & Main Street",
+  "desc": "A local Realtor's guide to Tigard neighborhoods: Downtown Tigard, Bull Mountain, Summerlake, Metzger and Washington Square, and Cook Park.",
+  "kw": "Tigard neighborhoods, living in Tigard Oregon, Tigard homes for sale, Bull Mountain homes, Summerlake, Metzger, Downtown Tigard",
+  "og": "Tigard Neighborhoods: A Local's Guide",
+  "ogd": "Main Street, Bull Mountain views, lakes and a riverfront park across Tigard."
+ },
+ "West-Linn-Neighborhoods": {
+  "name": "West Linn Neighborhoods",
+  "header": "West Linn Neighborhoods: A Local's Guide",
+  "title": "West Linn Neighborhoods Guide | Homes, Rivers & Main Street",
+  "desc": "A local Realtor's guide to West Linn neighborhoods: Historic Willamette, Bolton and Robinwood, Rosemont Summit, Hidden Springs and Pete's Mountain.",
+  "kw": "West Linn neighborhoods, living in West Linn Oregon, West Linn homes for sale, Historic Willamette, Robinwood, Rosemont Summit, Pete's Mountain",
+  "og": "West Linn Neighborhoods: A Local's Guide",
+  "ogd": "A historic main street, two rivers and wooded hillsides across West Linn."
+ },
+ "Happy-Valley-Neighborhoods": {
+  "name": "Happy Valley Neighborhoods",
+  "header": "Happy Valley Neighborhoods: A Local's Guide",
+  "title": "Happy Valley Neighborhoods Guide | Homes, Parks & Views",
+  "desc": "A local Realtor's guide to Happy Valley, OR neighborhoods: central Happy Valley, Scouters Mountain, Rock Creek, Pleasant Valley and Sunnyside.",
+  "kw": "Happy Valley neighborhoods, living in Happy Valley Oregon, Happy Valley homes for sale, Scouters Mountain, Rock Creek Happy Valley, Pleasant Valley",
+  "og": "Happy Valley Neighborhoods: A Local's Guide",
+  "ogd": "Nature parks, Mount Hood views and newer neighborhoods across Happy Valley."
+ },
+ "Oregon-City-Neighborhoods": {
+  "name": "Oregon City Neighborhoods",
+  "header": "Oregon City Neighborhoods: A Local's Guide",
+  "title": "Oregon City Neighborhoods Guide | Historic Homes & Main St",
+  "desc": "A local Realtor's guide to Oregon City neighborhoods: downtown and Main Street, the McLoughlin District, Canemah and Park Place.",
+  "kw": "Oregon City neighborhoods, living in Oregon City, Oregon City homes for sale, McLoughlin district, Canemah, historic homes Oregon City",
+  "og": "Oregon City Neighborhoods: A Local's Guide",
+  "ogd": "Oregon's first Main Street, historic bluffs and Willamette Falls."
+ },
+ "Milwaukie-Neighborhoods": {
+  "name": "Milwaukie Neighborhoods",
+  "header": "Milwaukie Neighborhoods: A Local's Guide",
+  "title": "Milwaukie Neighborhoods Guide | Homes, Trails & Downtown",
+  "desc": "A local Realtor's guide to Milwaukie, OR neighborhoods: Historic Milwaukie and downtown, Island Station, Ardenwald and Lake Road.",
+  "kw": "Milwaukie neighborhoods, living in Milwaukie Oregon, Milwaukie homes for sale, Historic Milwaukie, Island Station, Ardenwald",
+  "og": "Milwaukie Neighborhoods: A Local's Guide",
+  "ogd": "A riverfront downtown, light rail and trails across Milwaukie."
  }
 }

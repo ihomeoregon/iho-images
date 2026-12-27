@@ -95,6 +95,11 @@ def hub():
                 ('Beaverton-Hillsboro-Neighborhoods', 'WEST SIDE', 'Beaverton &amp; Hillsboro', 'Old Town, Bethany, Orenco Station and Main Street Hillsboro.'),
                 ('Lake-Oswego-Neighborhoods', 'LAKE OSWEGO', 'Lake Oswego Neighborhoods', 'Downtown, Lake Grove, Palisades and how lake access works.'),
                 ('Gresham-Neighborhoods', 'GRESHAM', 'Gresham Neighborhoods', 'Historic Downtown, the buttes, Pleasant Valley and more.'),
+                ('Tigard-Neighborhoods', 'TIGARD', 'Tigard Neighborhoods', 'Main Street, Bull Mountain, Summerlake and Cook Park.'),
+                ('West-Linn-Neighborhoods', 'WEST LINN', 'West Linn Neighborhoods', 'Historic Willamette, the riverfront and the hills.'),
+                ('Happy-Valley-Neighborhoods', 'HAPPY VALLEY', 'Happy Valley Neighborhoods', 'Nature parks, Mount Hood views and newer neighborhoods.'),
+                ('Oregon-City-Neighborhoods', 'OREGON CITY', 'Oregon City Neighborhoods', 'Main Street, the McLoughlin bluff and Canemah.'),
+                ('Milwaukie-Neighborhoods', 'MILWAUKIE', 'Milwaukie Neighborhoods', 'A riverfront downtown, light rail and trails.'),
                 ('Portland-Metro-vs-SW-Washington', 'OREGON VS WASHINGTON', 'Where Should You Buy?', 'Taxes, buying costs, commutes and lifestyle, side by side.'),
                 ('Moving-to-Portland-Metro', 'RELOCATION', 'Moving to Portland Metro', 'Where to live, weather, getting around and your first-30-days checklist.'),
                 ('LGBTQ-Homebuyer-Guide', 'BUYER GUIDE', 'LGBTQ+ Homebuyer Guide', 'Your rights, buying with a partner and local community resources.'),
@@ -111,6 +116,11 @@ NB_LINK = {
     'Hillsboro': 'Want a closer look? My ' + _nl('Beaverton-Hillsboro-Neighborhoods', 'Beaverton &amp; Hillsboro neighborhood guide') + ' covers Orenco Station, AmberGlen &amp; Tanasbourne, Downtown Hillsboro and more.',
     'Lake Oswego': 'Want a closer look? My ' + _nl('Lake-Oswego-Neighborhoods', 'Lake Oswego neighborhood guide') + ' covers downtown and First Addition, Old Town, Lake Grove, Palisades and Westlake, plus how lake access works.',
     'Gresham': 'Want a closer look? My ' + _nl('Gresham-Neighborhoods', 'Gresham neighborhood guide') + ' covers Historic Downtown, the Civic Neighborhood, Gresham Butte, Pleasant Valley and Northeast Gresham.',
+    'Tigard': 'Want a closer look? My ' + _nl('Tigard-Neighborhoods', 'Tigard neighborhood guide') + ' covers Downtown Tigard, Bull Mountain, Summerlake, Metzger and Cook Park.',
+    'West Linn': 'Want a closer look? My ' + _nl('West-Linn-Neighborhoods', 'West Linn neighborhood guide') + ' covers Historic Willamette, Bolton and Robinwood, Rosemont Summit and Pete\'s Mountain.',
+    'Happy Valley': 'Want a closer look? My ' + _nl('Happy-Valley-Neighborhoods', 'Happy Valley neighborhood guide') + ' covers central Happy Valley, Scouters Mountain, Rock Creek and Sunnyside.',
+    'Oregon City': 'Want a closer look? My ' + _nl('Oregon-City-Neighborhoods', 'Oregon City neighborhood guide') + ' covers downtown and Main Street, the McLoughlin District, Canemah and Park Place.',
+    'Milwaukie': 'Want a closer look? My ' + _nl('Milwaukie-Neighborhoods', 'Milwaukie neighborhood guide') + ' covers Historic Milwaukie, Island Station, Ardenwald and Lake Road.',
 }
 
 if __name__ == '__main__':
