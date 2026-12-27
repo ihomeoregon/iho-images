@@ -230,7 +230,7 @@ def neighborhoods():
                  '<strong>Check the details by address.</strong> School boundaries, zoning and future projects are all address-specific. ' + E('https://www.portlandmaps.com/', 'PortlandMaps') + ' shows zoning, permits and property details for any address.']))
     P.append(tip('Pick two or three neighborhoods you love, then let me set up a saved search for each. You\'ll see new listings the moment they hit the market, and we can tour the best ones together.'))
     P.append(h2('Moving to Portland?'))
-    P.append('<p>Start with my ' + O('/Living-in-Portland', 'Living in Portland guide') + ' for events and things to do all year, explore the suburbs in my ' + O('/City-Guides', 'city guides') + ', and see ' + O('/Portland-Metro-vs-SW-Washington', 'how Portland Metro compares with SW Washington') + ' on taxes and commutes. When you\'re ready, I can connect you with ' + O('/Trusted-Lender-Referrals', 'trusted local lenders') + ' and walk you through ' + O('/The-Buying-Process', 'how buying works') + '.</p>')
+    P.append('<p>Start with my ' + O('/Moving-to-Portland-Metro', 'relocation guide') + ' and my ' + O('/Living-in-Portland', 'Living in Portland guide') + ' for events and things to do all year, explore the suburbs in my ' + O('/City-Guides', 'city guides') + ', and see ' + O('/Portland-Metro-vs-SW-Washington', 'how Portland Metro compares with SW Washington') + ' on taxes and commutes. When you\'re ready, I can connect you with ' + O('/Trusted-Lender-Referrals', 'trusted local lenders') + ' and walk you through ' + O('/The-Buying-Process', 'how buying works') + '.</p>')
     P.append(cta('Want a tour of a few neighborhoods?'))
     P.append(SIGN)
     P.append(FH_NOTE)
@@ -284,7 +284,7 @@ def or_vs_wa():
                  '<strong>Work in Washington or remotely for a Washington employer?</strong> Living in Washington can mean little or no state income tax.',
                  '<strong>Big purchases ahead?</strong> Oregon\'s lack of sales tax can matter more than you think.',
                  '<strong>Retired or living on investments?</strong> Talk with a tax professional; the answer depends heavily on your income sources.']))
-    P.append('<p>Wherever you land, I can show you homes on both sides, compare the full cost of ownership for each one, and connect you with ' + O('/Trusted-Lender-Referrals', 'lenders licensed in both states') + '. Browse ' + O('/Oregon-Listings', 'Oregon listings') + ' or ' + O('/Washington-Listings', 'SW Washington listings') + ', or explore ' + O('/Portland-Neighborhoods', 'Portland\'s neighborhoods') + '.</p>')
+    P.append('<p>Moving from out of state? Start with my ' + O('/Moving-to-Portland-Metro', 'relocation guide') + '. Wherever you land, I can show you homes on both sides, compare the full cost of ownership for each one, and connect you with ' + O('/Trusted-Lender-Referrals', 'lenders licensed in both states') + '. Browse ' + O('/Oregon-Listings', 'Oregon listings') + ' or ' + O('/Washington-Listings', 'SW Washington listings') + ', or explore ' + O('/Portland-Neighborhoods', 'Portland\'s neighborhoods') + '.</p>')
     P.append('<p style="font-size: 14px; color: #666;"><em>This page is general information, not tax or legal advice. Tax rules change; please confirm details with a qualified tax professional.</em></p>')
     P.append(cta('Weighing Oregon vs Washington?'))
     P.append(SIGN)
@@ -337,12 +337,97 @@ def lgbtq():
                  E('https://fhco.org/', 'Fair Housing Council of Oregon') + ' and the ' + E('https://fhcwashington.org/', 'Fair Housing Center of Washington') + ' if you ever need help with a housing concern.']))
 
     P.append(h2('Ready to Start?'))
-    P.append('<p>Begin with ' + O('/The-Buying-Process', 'how buying works') + ', browse ' + O('/Oregon-Listings', 'Oregon') + ' or ' + O('/Washington-Listings', 'SW Washington') + ' listings, or ' + O('/Request-a-Private-Showing', 'request a private showing') + '. Selling first? Get a ' + O('/Your-Home-Value', 'free home value estimate') + '.</p>')
+    P.append('<p>Moving from out of town? See my ' + O('/Moving-to-Portland-Metro', 'relocation guide') + '. Begin with ' + O('/The-Buying-Process', 'how buying works') + ', browse ' + O('/Oregon-Listings', 'Oregon') + ' or ' + O('/Washington-Listings', 'SW Washington') + ' listings, or ' + O('/Request-a-Private-Showing', 'request a private showing') + '. Selling first? Get a ' + O('/Your-Home-Value', 'free home value estimate') + '.</p>')
     P.append('<p style="font-size: 14px; color: #666;"><em>General information, not legal or tax advice. For title and estate questions, please consult a licensed attorney.</em></p>')
     P.append(cta('Questions about buying? Let\'s talk.'))
     P.append(SIGN)
     P.append(FH_NOTE)
     P.append(foot(O('/LGBTQ-Fair-Housing-Rights', 'LGBTQ+ fair housing rights'), O('/City-Guides', 'City guides'), O('/Client-Reviews', 'Read client reviews')))
+    P.append('</div>')
+    return '\n'.join(P) + '\n'
+
+
+# ---------------------------------------------------------------- Relocation
+def relocation():
+    P = [HIDE, hero('RELOCATION GUIDE', 'Moving to Portland Metro &amp; SW Washington', 'Everything to know before you move, from choosing a side of the river to your first 30 days'), WRAP_OPEN]
+    P.append('<p style="font-size: 19px; margin: 0 0 18px;">Thinking about a move to Portland Metro or SW Washington, but not sure where to start? You\'re not alone. People come here for the forests, rivers and mountains, the food and arts scene, and a pace of life that leaves room for all of it. This guide walks you through the big decisions and the practical to-dos, with links to everything you\'ll need.</p>')
+    P.append('<p>I\'m a Principal Broker in Oregon and a Broker in Washington, so I help buyers relocate to both sides of the Columbia River. Use this page as your starting point, and reach out any time you want a local\'s take.</p>')
+    P.append('<div style="background: #1b2a44; border-radius: 12px; padding: 24px 24px; margin: 22px 0; border-left: 6px solid #FCB408;">'
+             '<p style="color: #FCB408; font-weight: bold; letter-spacing: 1.5px; font-size: 13px; margin: 0 0 8px;">BUYING FROM OUT OF TOWN? SEE EVERYTHING, WITHOUT THE FLIGHT</p>'
+             '<p style="color: #ffffff; font-size: 17px; margin: 0 0 10px;">I\'ve helped multiple clients buy their home without ever walking through it in person, thanks to my thorough live video tours. I don\'t just show the highlights. I take you into every room, closet and corner, open the cabinets, check the yard and the systems, and walk you down the street so you see the surroundings, too.</p>'
+             '<p style="color: #e8ecf2; font-size: 17px; margin: 0;">Along the way, I give you my honest take: anything I notice about the home\'s condition, layout, noise or traffic, with your plans for the home in mind. You make the decision; I make sure you have the full picture.</p></div>')
+    P.append(box('IN THIS GUIDE', ul(['<a href="#lay-of-the-land" style="color: #1b2a44; font-weight: bold;">1. The lay of the land</a>',
+        '<a href="#oregon-or-washington" style="color: #1b2a44; font-weight: bold;">2. Oregon or Washington?</a>',
+        '<a href="#weather" style="color: #1b2a44; font-weight: bold;">3. The weather, honestly</a>',
+        '<a href="#getting-around" style="color: #1b2a44; font-weight: bold;">4. Getting around</a>',
+        '<a href="#buying-from-afar" style="color: #1b2a44; font-weight: bold;">5. Buying a home from out of town</a>',
+        '<a href="#first-30-days" style="color: #1b2a44; font-weight: bold;">6. Your first 30 days checklist</a>',
+        '<a href="#weekends" style="color: #1b2a44; font-weight: bold;">7. What you\'ll do on weekends</a>'])))
+
+    def sec(aid, t):
+        return f'<h2 id="{aid}" style="font-size: 25px; margin: 34px 0 10px; scroll-margin-top: 90px;"><span style="color: #1b2a44;">{t}</span></h2>'
+
+    P.append(sec('lay-of-the-land', '1. The Lay of the Land'))
+    P.append('<p>The region spreads out from the city of Portland in every direction, and each area has its own feel:</p>')
+    P.append(ul(['<strong>The city of Portland</strong> is a city of distinct neighborhoods, each with its own main street. Start with my ' + O('/Portland-Neighborhoods', 'Portland neighborhood guide') + '.',
+                 '<strong>West of Portland</strong> (Washington County): ' + O('/Living-in-Beaverton', 'Beaverton') + ', ' + O('/Living-in-Hillsboro', 'Hillsboro') + ' and ' + O('/Living-in-Tigard', 'Tigard') + ', home to much of the region\'s tech industry and connected by MAX light rail.',
+                 '<strong>South of Portland</strong> (Clackamas County): ' + O('/Living-in-Lake-Oswego', 'Lake Oswego') + ', ' + O('/Living-in-West-Linn', 'West Linn') + ', ' + O('/Living-in-Happy-Valley', 'Happy Valley') + ', ' + O('/Living-in-Oregon-City', 'Oregon City') + ', ' + O('/Living-in-Milwaukie', 'Milwaukie') + ' and ' + O('/Living-in-Clackamas', 'Clackamas') + '.',
+                 '<strong>East County</strong>: ' + O('/Living-in-Gresham', 'Gresham') + ', ' + O('/Living-in-Troutdale', 'Troutdale') + ' and ' + O('/Living-in-Corbett', 'Corbett') + ', the gateway to the Columbia River Gorge.',
+                 '<strong>North along the Columbia</strong>: ' + O('/Living-in-Scappoose', 'Scappoose') + ' and ' + O('/Living-in-St-Helens', 'St. Helens') + ' in Oregon.',
+                 '<strong>SW Washington</strong> (Clark and Cowlitz counties): ' + O('/Living-in-Vancouver', 'Vancouver') + ', ' + O('/Living-in-Camas', 'Camas') + ', ' + O('/Living-in-Washougal', 'Washougal') + ', ' + O('/Living-in-Ridgefield', 'Ridgefield') + ', ' + O('/Living-in-Battle-Ground', 'Battle Ground') + ', ' + O('/Living-in-Hazel-Dell', 'Hazel Dell') + ', ' + O('/Living-in-Brush-Prairie', 'Brush Prairie') + ', ' + O('/Living-in-La-Center', 'La Center') + ' and ' + O('/Living-in-Longview', 'Longview') + '.']))
+    P.append('<p>Every community has its own guide with annual events, parks and local links. See them all on my ' + O('/City-Guides', 'City Guides page') + '.</p>')
+
+    P.append(sec('oregon-or-washington', '2. Oregon or Washington?'))
+    P.append('<p>It\'s the first big decision most people make. Oregon has no sales tax but does have a state income tax. Washington has no general income tax today but does have sales tax. Where you work matters too: Oregon taxes wages earned in Oregon even if you live in Washington.</p>')
+    P.append('<p>Read my full side-by-side comparison of taxes, buying costs and commutes: ' + O('/Portland-Metro-vs-SW-Washington', 'Portland Metro vs SW Washington: Where Should You Buy?') + '</p>')
+
+    P.append(sec('weather', '3. The Weather, Honestly'))
+    P.append('<p>The Pacific Northwest has a reputation for rain, and it\'s earned, mostly from fall through spring. Winters are generally mild and gray, with steady drizzle more often than downpours, and snow in the city is usually occasional rather than an all-season affair. The rainy season isn\'t nonstop, either: dry spells and crisp, sunny days break through all winter, and locals make the most of them with a walk in the park or a drive to the Gorge. The payoff is spring, when the region turns green and flowering, and summer, which is typically warm, dry and sunny, with long evenings outdoors.</p>')
+    P.append(tip('A good rain jacket, a favorite neighborhood coffee shop and a winter weekend trip to the mountains make the first gray season easy. Plan your house hunt for any season: homes show their drainage, roofs and gutters best in the rain.'))
+
+    P.append(sec('getting-around', '4. Getting Around'))
+    P.append(ul(['<strong>Transit:</strong> ' + E('https://trimet.org/', 'TriMet') + ' runs MAX light rail, buses and WES commuter rail in the Oregon metro area, along with the ' + E('https://portlandstreetcar.org/', 'Portland Streetcar') + ' in the city. ' + E('https://www.c-tran.com/', 'C-TRAN') + ' serves Clark County, including express buses into Portland.',
+                 '<strong>Driving:</strong> I-5 and I-205 are the main north-south routes, with bridges over the Columbia between Vancouver and Portland. Test your commute at rush hour before you choose a neighborhood.',
+                 '<strong>Biking and walking:</strong> Portland is known for its bike lanes and neighborhood greenways, and many close-in neighborhoods are very walkable.',
+                 '<strong>Flying:</strong> ' + E('https://www.flypdx.com/', 'Portland International Airport (PDX)') + ' serves the whole region and opened its new main terminal, with its signature wood roof, in August 2024. The MAX Red Line runs straight there.']))
+
+    P.append(sec('buying-from-afar', '5. Buying a Home From Out of Town'))
+    P.append('<p>Buying from another state is very doable with the right plan. Here\'s how I help relocating buyers:</p>')
+    P.append(ul(['<strong>A strategy call first.</strong> We talk through your budget, commute, must-haves and timeline, and I suggest areas to explore based on what you tell me you want.',
+                 '<strong>Smart saved searches.</strong> I set up listing alerts for the areas you choose, so you see new homes the moment they hit the market.',
+                 '<strong>Thorough live video tours.</strong> I walk you through every room and corner, the yard and the street, and share honest notes on anything I see. Multiple clients have bought this way without visiting first.',
+                 '<strong>A focused visit.</strong> When you come to town, we plan a tour day around the homes and areas that best fit your list.',
+                 '<strong>Local financing.</strong> I\'ll introduce you to ' + O('/Trusted-Lender-Referrals', 'trusted local lenders') + ' who know both states, so your pre-approval is ready before you tour.',
+                 '<strong>Skilled negotiation.</strong> As a Certified Negotiation Expert (CNE), trained in advanced real estate negotiation, I work to get you the best terms, even when you\'re buying from afar.']))
+    P.append('<p>Selling a home where you live now? I can also connect you with a trusted agent there through my ' + O('/Relocation-Agent-Referrals', 'relocation agent referrals') + '. And see ' + O('/The-Buying-Process', 'how the buying process works') + ' here.</p>')
+
+    P.append(sec('first-30-days', '6. Your First 30 Days Checklist'))
+    P.append('<p>Both states give new residents 30 days to switch over the basics:</p>')
+    P.append(table(['', 'Oregon', 'Washington'], [
+        ['<strong>Driver license</strong>', 'Within 30 days at an ' + E('https://www.oregon.gov/odot/dmv/pages/new2or/moving.aspx', 'Oregon DMV') + ' office', 'Within 30 days at a ' + E('https://dol.wa.gov/node/471', 'Washington DOL') + ' office'],
+        ['<strong>Vehicle title and registration</strong>', 'Within 30 days', 'Within 30 days; you\'ll need your WA license first'],
+        ['<strong>Electricity</strong>', E('https://portlandgeneral.com/', 'PGE') + ' or ' + E('https://www.pacificpower.net/', 'Pacific Power') + ', depending on the address', E('https://www.clarkpublicutilities.com/', 'Clark Public Utilities') + ' in Clark County'],
+        ['<strong>Natural gas</strong>', E('https://www.nwnatural.com/', 'NW Natural'), E('https://www.nwnatural.com/', 'NW Natural') + ' in much of Clark County'],
+        ['<strong>Register to vote</strong>', E('https://sos.oregon.gov/voting', 'Oregon voter registration') + ' (vote by mail)', E('https://www.sos.wa.gov/elections', 'Washington voter registration') + ' (vote by mail)'],
+    ]))
+    P.append(ul(['<strong>Water, sewer and garbage</strong> are set up through your city or a local hauler; I\'ll share the right contacts for your new address.',
+                 '<strong>Get a library card</strong> at ' + E('https://multcolib.org/', 'Multnomah County Library') + ', your county library, or ' + E('https://www.fvrl.org/', 'Fort Vancouver Regional Library') + ' in SW Washington.',
+                 '<strong>Need home services?</strong> See ' + O('/Trusted-Home-Service-Pros', 'my trusted home pros') + ' for movers, cleaners, contractors and more.']))
+    P.append('<p style="font-size: 14px; color: #666;"><em>Requirements can change; confirm details with each agency before your move.</em></p>')
+
+    P.append(sec('weekends', '7. What You\'ll Do on Weekends'))
+    P.append(ul(['<strong>The Columbia River Gorge</strong>, with waterfalls and trails less than an hour east of Portland.',
+                 '<strong>Mt. Hood</strong> for skiing, snowshoeing and summer hikes, about an hour and a half from the city.',
+                 '<strong>The Oregon Coast</strong>, with beach towns about an hour and a half to two hours west.',
+                 '<strong>Willamette Valley wine country</strong>, just southwest of the metro.',
+                 '<strong>Close to home:</strong> street fairs, farmers markets, food carts, live music and festivals all year. Each of my ' + O('/City-Guides', 'city guides') + ' lists its favorite annual events by season.']))
+
+    P.append(h2('Ready to Start Planning Your Move?'))
+    P.append('<p>Text me your timeline, the areas you\'re curious about and what matters most in your next home. I\'ll send back a few suggestions and set up your listing alerts so you can start browsing right away. You can also start with ' + O('/Oregon-Listings', 'Oregon listings') + ' or ' + O('/Washington-Listings', 'SW Washington listings') + '.</p>')
+    P.append(cta('Moving to Portland Metro or SW Washington?'))
+    P.append(SIGN)
+    P.append(FH_NOTE)
+    P.append(foot(O('/City-Guides', '&larr; All city guides'), O('/Portland-Neighborhoods', 'Portland neighborhoods'), O('/Client-Reviews', 'Read client reviews')))
     P.append('</div>')
     return '\n'.join(P) + '\n'
 
@@ -357,6 +442,11 @@ PAGES = {
         desc='Oregon or Washington? Compare income and sales tax, property tax, buying costs, commutes and lifestyle with a Realtor licensed in both states.',
         kw='Oregon vs Washington taxes, live in Vancouver work in Portland, Portland vs Vancouver WA, buy a home Oregon or Washington, Clark County vs Portland',
         og='Portland Metro vs SW Washington: Where Should You Buy?', ogd='Taxes, buying costs, commutes and lifestyle, compared side by side.'),
+    'Moving-to-Portland-Metro': dict(fn=relocation, name='Moving to Portland Metro', header='Moving to Portland Metro & SW Washington: Your Relocation Guide',
+        title='Moving to Portland Metro & SW Washington | Relocation Guide',
+        desc='Relocating to Portland Metro or SW Washington? Where to live, Oregon vs Washington, weather, getting around and your first-30-days checklist.',
+        kw='moving to Portland Oregon, relocating to Portland, moving to Vancouver WA, Portland relocation guide, new to Oregon checklist, Portland Metro realtor',
+        og='Moving to Portland Metro & SW Washington: Your Relocation Guide', ogd='Where to live, Oregon vs Washington, weather, commutes and your first-30-days checklist.'),
     'LGBTQ-Homebuyer-Guide': dict(fn=lgbtq, name='LGBTQ+ Homebuyer Guide', header='An LGBTQ+ Homebuyer\'s Guide to Portland Metro & SW Washington',
         title='LGBTQ+ Homebuyer Guide | Portland Metro & SW Washington',
         desc='Buying a home as an LGBTQ+ buyer in Oregon or Washington: your fair housing rights, buying with a partner, and local community resources.',
